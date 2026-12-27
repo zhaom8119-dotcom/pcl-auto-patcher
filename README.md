@@ -4,7 +4,7 @@
 
 ## 中文
 
-恢复 Plain Craft Launcher 2（PCL 2）自带的 Minecraft 下载和整合包安装功能，并在 PCL 更新后自动重新打补丁。
+恢复 Plain Craft Launcher 2（PCL 2）自带的 Minecraft 下载和整合包安装功能。PCL 更新后，重新运行一次即可再次打上补丁。
 
 **保留新版 PCL 的全部功能。** 补丁直接应用于你现有的 PCL 版本，只解除下载限制，不会降级，也不会换成旧版本。
 
@@ -14,11 +14,11 @@
 
 1. 在 Releases 中下载 `PCL.Auto.Patcher.exe`。
 2. 把它放到 `Plain Craft Launcher 2.exe` 所在的文件夹。
-3. 以后用它代替 PCL 打开。它会在需要时打补丁，然后启动 PCL。
+3. 双击运行。它会打好补丁，然后启动 PCL。
+
+**只需运行一次。** 打好补丁后，照常直接打开 PCL 2 即可。PCL 更新后补丁会失效，届时重新运行一次本工具就能恢复下载功能。
 
 原版 PCL 会保存在同一文件夹，文件名为 `Plain Craft Launcher 2.original-<版本>.exe.bak`。
-
-如果 PCL 更新后自行重启，下载可能会再次被限制。关闭 PCL，再用本工具打开即可。
 
 本程序没有数字签名，并且会修改另一个程序，因此 Windows 或杀毒软件可能会发出警告。你可以查看源代码并自行编译。程序默认显示中文，加上 `--en` 可切换为英文。
 
@@ -51,7 +51,7 @@ dotnet build -c Release
 
 ## English
 
-Re-enables the built-in Minecraft download and modpack install features in Plain Craft Launcher 2 (PCL 2), and applies the patch again after PCL updates.
+Re-enables the built-in Minecraft download and modpack install features in Plain Craft Launcher 2 (PCL 2). After a PCL update, run it once more to apply the patch again.
 
 **You keep all the features of the new PCL version.** The patcher works on the PCL version you already have and only removes the download block. It does not downgrade PCL or replace it with an older version.
 
@@ -61,7 +61,9 @@ This is an unofficial tool. It is not made or supported by the PCL developers, w
 
 1. Download `PCL.Auto.Patcher.exe` from Releases.
 2. Put it in the same folder as `Plain Craft Launcher 2.exe`.
-3. Open it instead of PCL. It patches PCL if needed, then starts it.
+3. Run it. It patches PCL, then starts it.
+
+**You only need to run it once.** After that, open PCL 2 directly as usual. A PCL update removes the patch, so run this tool once more after each update to get downloads back.
 
 The original PCL is kept beside it as `Plain Craft Launcher 2.original-<version>.exe.bak`.
 
