@@ -2,6 +2,10 @@
 
 [中文](#中文) | [English](#english)
 
+**⚠️ PCL 2.100.0 及以上版本通常不再需要本补丁。** 根据 PCL 2.100.0 的更新说明，在 PCL 登录过正版账号后，即可正常下载 MC、安装整合包。请优先更新 PCL 并登录正版账号。本补丁未在 2.100.0 上测试过。
+
+**⚠️ PCL 2.100.0 and later normally don't need this patch.** According to the PCL 2.100.0 update notes, Minecraft downloads and modpack installs work again once you have signed in to a genuine Minecraft account in PCL. Update PCL and sign in first. This patch has not been tested on 2.100.0.
+
 ## 中文
 
 恢复 Plain Craft Launcher 2（PCL 2）自带的 Minecraft 下载和整合包安装功能。PCL 更新后，重新运行一次即可再次打上补丁。
